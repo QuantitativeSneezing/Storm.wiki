@@ -223,4 +223,98 @@ user's information.
 
 
 ## GAME ROUTES
-GET
+GET ALL GAMES
+* Require Authentication: False
+* Request
+  * Method: GET
+  * URL: /api/games/all
+  * Body: none
+
+GET LIBRARY GAMES
+* Require Authentication: True
+* Request
+  * Method: GET
+  * URL: /api/games/library
+  * Body: none
+
+GET GAMES IN CART
+* Require Authentication: True
+* Request
+  * Method: GET
+  * URL: /api/games/cart
+  * Body: none
+
+ADD GAMES TO LIBRARY (checkout)
+* Require Authentication: True
+* Request
+  * Method: POST
+  * URL: /api/games/library
+  * Body: {games : [{game object}, {game object}]}
+(note: this clears the cart)
+
+ADD GAME TO CART
+* Require Authentication: True
+* Request
+  * Method: POST
+  * URL: /api/games/cart
+  * Body: {game :{game object}}
+
+REMOVE GAME FROM CART
+* Require Authentication: True
+* Request
+  * Method: DELETE
+  * URL: /api/games/cart/:gameID
+  * Body: none
+
+## SOCIAL ROUTES
+### FRIENDS
+GET FRIENDS
+* Require Authentication: True
+* Request
+  * Method: GET
+  * URL: /api/friends/:userId
+  * Body: none
+
+POST FRIEND
+* Require Authentication: True
+* Request
+  * Method: POST
+  * URL: /api/friends/new
+  * Body: {friendId, userId}
+
+DELETE FRIEND
+* Require Authentication: True
+* Request
+  * Method: DELETE
+  * URL: /api/friends/:UserID
+  * Body: {friendId}
+
+### MESSAGES
+GET MESSAGES
+* Require Authentication: True
+* Request
+  * Method: GET
+  * URL: /api/messages/:userId
+  * Body: none
+
+POST MESSAGE
+* Require Authentication: True
+* Request
+  * Method: POST
+  * URL: /api/messages/new
+  * Body: {content, userId, friendId}
+ 
+UPDATE MESSAGE
+* Require Authentication: True
+* Request
+  * Method: POST
+  * URL: /api/messages/:messageId
+  * Body: {content, userId, friendId}
+
+DELETE MESSAGE
+* Require Authentication: True
+* Request
+  * Method: DELETE
+  * URL: /api/messages/:UserID
+  * Body: {messageId}
+
