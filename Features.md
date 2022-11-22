@@ -23,3 +23,4 @@
 
 ## Wishlist:
 * Users should be able to wishlist games they wish to purchase later
+* Users should be able to remove games from their wishlist
