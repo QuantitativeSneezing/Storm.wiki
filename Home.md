@@ -15,4 +15,4 @@ Find out more about Storm through its wiki links here :
 # [Wireframes](https://github.com/QuantitativeSneezing/Storm/wiki/Wireframes)
 
 
-https://github.com/QuantitativeSneezing/Storm/blob/main/current%20schema%20revision.png
+[Schema](https://github.com/QuantitativeSneezing/Storm/blob/main/current%20schema%20revision.png)
