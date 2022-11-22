@@ -33,5 +33,24 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to the Storm Homepage.
       * So that I can easily log out to keep my information secure.
+
+## Games
+* As a logged in and authorized user, I want to be able to modify which games are in my cart to purchase them later
+* As a logged in and authorized user, I want to be able to check out my cart to add those games to my library
+
+## Reviews
+* As a logged in and authorized user, I want to be able to leave reviews for games I own
+* As a logged in and authorized user, I want to be able to edit my existing reviews
+* As a logged in and authorized user, I want to be able to delete my existing reviews
+
+## Friends
+* As a logged in and authorized user, I want to be able to add other users to my friends list
+* As a logged in and authorized user, I want to be able to remove other users from my friends list
+* As a logged in and authorized user, I want to be able to see my friends from the friends tab
+
+## Messages
+* As a logged in and authorized user, I want to be able to send messages to my friends
+* As a logged in and authorized user, I want to be able to edit messages I have sent to my friends
+* As a logged in and authorized user, I want to be able to delete messages I have sent to my friends
