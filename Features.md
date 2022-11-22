@@ -15,3 +15,11 @@
 # Messages:
 * Users should be able to create, read, update and delete messages between them and their friends
 * Unfriending another user should *not* delete that message history unless requested
+
+### Bonus Features:
+
+## Search:
+* Users should be able to search for games using the search function
+
+## Wishlist:
+* Users should be able to wishlist games they wish to purchase later
